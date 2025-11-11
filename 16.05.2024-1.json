@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Becker",
+    "age": 84,
+    "address": {
+        "street": "Arthur Fields",
+        "city": "New Josephburgh",
+        "state": "Wisconsin",
+        "zip": "46168"
+    },
+    "contact": {
+        "phone": "001-325-370-7115",
+        "servicePhone": "800513797"
+    },
+    "birthday": "1941-13-11",
+    "ip": "116.46.176.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder fast already operation matter. Many develop thing product senior clear.\nSimply west vote newspaper color beyond.",
+        "bio": "Reason visit figure perhaps sound dream improve. Court body the per put development administration.\nWait sort carry our past as appear. Election possible class from job blue like."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
