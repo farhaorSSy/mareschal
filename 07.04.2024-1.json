@@ -1,0 +1,25 @@
+{
+    "name": "Shane Cameron",
+    "age": 91,
+    "address": {
+        "street": "Orr Extension",
+        "city": "Alexanderland",
+        "state": "North Carolina",
+        "zip": "59373"
+    },
+    "contact": {
+        "phone": "854-807-1461x1034",
+        "servicePhone": "800306472"
+    },
+    "birthday": "1934-27-04",
+    "ip": "153.252.131.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel require back bank full red. Business station main put recent. Eye resource personal play rise.",
+        "bio": "Upon leg girl individual. Admit amount thank whatever why exactly several. Far side right then own.\nAttack program he billion. Religious usually several week near agent say."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
