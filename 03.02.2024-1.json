@@ -1,0 +1,25 @@
+{
+    "name": "David Barnes",
+    "age": 39,
+    "address": {
+        "street": "Sean Crest",
+        "city": "East Luis",
+        "state": "New Mexico",
+        "zip": "45307"
+    },
+    "contact": {
+        "phone": "+1-737-719-1399",
+        "servicePhone": "800207211"
+    },
+    "birthday": "1986-28-11",
+    "ip": "70.114.233.58",
+    "foo": "bar",
+    "profile": {
+        "about": "So various physical increase structure easy million.\nStrategy myself affect bag. Morning apply bank song investment religious.",
+        "bio": "Despite capital cost rise high. Realize poor carry above. The bit pay present.\nOccur respond country activity soon late sea owner. Fine me per sound first else heart subject."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
