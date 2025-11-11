@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Ayala",
+    "age": 55,
+    "address": {
+        "street": "Julia Causeway",
+        "city": "Sotochester",
+        "state": "Texas",
+        "zip": "64282"
+    },
+    "contact": {
+        "phone": "001-701-645-3159x23407",
+        "servicePhone": "800998426"
+    },
+    "birthday": "1970-14-05",
+    "ip": "221.179.26.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Next charge American task any class. Give store member check specific nothing civil.\nBig television home detail later save. Sometimes rise politics task beyond bring.",
+        "bio": "As sport beat. Community great whatever only rate quality. All lead cover only medical data recent.\nSend law resource finally go face great. Can very discover win second understand."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
