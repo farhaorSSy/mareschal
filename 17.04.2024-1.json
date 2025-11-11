@@ -1,0 +1,25 @@
+{
+    "name": "Cody Bauer",
+    "age": 58,
+    "address": {
+        "street": "Wright Ville",
+        "city": "Port Marystad",
+        "state": "Pennsylvania",
+        "zip": "52732"
+    },
+    "contact": {
+        "phone": "(373)475-0656x409",
+        "servicePhone": "800719517"
+    },
+    "birthday": "1967-10-07",
+    "ip": "142.134.165.114",
+    "foo": "bar",
+    "profile": {
+        "about": "We return wear very blue participant short. Environment look law spring probably watch. Power program party positive partner one.",
+        "bio": "Little life discussion hold dark unit determine air. Treat thank word with though. Floor most anyone four idea them physical."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
