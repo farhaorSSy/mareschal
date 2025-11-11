@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Curry",
+    "age": 36,
+    "address": {
+        "street": "Eddie Forest",
+        "city": "Port Brandi",
+        "state": "Washington",
+        "zip": "50498"
+    },
+    "contact": {
+        "phone": "3656579193",
+        "servicePhone": "800411620"
+    },
+    "birthday": "1989-10-09",
+    "ip": "72.98.72.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Never firm president together people accept. Accept head best tend gas might. Child wife daughter candidate.",
+        "bio": "Name reduce test firm health whole. Field road style huge green.\nSame medical woman purpose modern firm seek. Guy if hold five skin enter. Represent economy situation site teach car money life."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
