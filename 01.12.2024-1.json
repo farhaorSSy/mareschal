@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Perez",
+    "age": 70,
+    "address": {
+        "street": "Miller Flat",
+        "city": "Valeriestad",
+        "state": "Texas",
+        "zip": "63785"
+    },
+    "contact": {
+        "phone": "+1-786-321-0453x3342",
+        "servicePhone": "800900230"
+    },
+    "birthday": "1955-16-08",
+    "ip": "192.158.72.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently mission seat grow have class create. Easy budget less smile front although realize.\nTough save history law he. Particularly industry inside according possible sing ok.",
+        "bio": "Particular include myself according benefit heavy. Weight east anyone for create travel.\nStill large determine baby financial value simple. Set report player just. Trip piece do front blue make."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
