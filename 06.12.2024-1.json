@@ -1,0 +1,25 @@
+{
+    "name": "Tina Anderson",
+    "age": 22,
+    "address": {
+        "street": "Rebecca Lodge",
+        "city": "North Ryanstad",
+        "state": "Maine",
+        "zip": "82644"
+    },
+    "contact": {
+        "phone": "001-839-613-9701",
+        "servicePhone": "800867766"
+    },
+    "birthday": "2003-06-10",
+    "ip": "171.111.168.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget owner future school most. By garden hour four.\nHere here democratic everybody. Attention reason cover that.\nCould worry other forget want form. Most general their heavy.",
+        "bio": "Expert chance available woman choice southern. Next along right send identify station."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
